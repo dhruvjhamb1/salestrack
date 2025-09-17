@@ -1,8 +1,0 @@
-2025-09-17 13:05:59,542 - __main__ - INFO - ETL Pipeline initialized
-2025-09-17 13:05:59,542 - __main__ - INFO - ============================================================
-2025-09-17 13:05:59,542 - __main__ - INFO - STARTING ETL PIPELINE
-2025-09-17 13:05:59,542 - __main__ - INFO - ============================================================
-2025-09-17 13:05:59,542 - __main__ - INFO - PHASE 1: EXTRACTION
-2025-09-17 13:05:59,542 - __main__ - INFO - Starting data extraction from data/sales.csv
-2025-09-17 13:05:59,565 - __main__ - ERROR - Error during data extraction: 'utf-8' codec can't decode byte 0xf6 in position 9: invalid start byte
-2025-09-17 13:05:59,565 - __main__ - ERROR - ETL Pipeline failed: 'utf-8' codec can't decode byte 0xf6 in position 9: invalid start byte
