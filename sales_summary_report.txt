@@ -1,0 +1,22 @@
+
+SALES DATA ANALYTICS SUMMARY REPORT
+===================================
+
+📊 OVERVIEW METRICS
+• Total Orders: 9,994
+• Unique Customers: 793
+• Unique Products: 1,862
+• Analysis Period: 2014-01-03 00:00:00 to 2017-12-30 00:00:00
+
+💰 FINANCIAL PERFORMANCE
+• Total Revenue: $2,297,200.86
+• Total Profit: $286,397.02
+• Average Profit Margin: 12.03%
+• Average Order Value: $229.86
+
+🏆 TOP PERFORMERS
+• Top Customer: Sean Miller ($25,043.05)
+• Top Product: Canon imageCLASS 2200 Advanced Copier... ($61,599.82)
+• Best Region: West ($725,457.82)
+
+Generated: 2025-09-17 13:13:20
